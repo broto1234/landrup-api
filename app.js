@@ -12,6 +12,7 @@ app.use(cors({
   origin: [
     "http://localhost:3000",
     // "https://your-frontend.vercel.app"
+    "https://landrup-dans-omega.vercel.app"
   ]
 }));
 app.use("/file-bucket", express.static("assets"));
